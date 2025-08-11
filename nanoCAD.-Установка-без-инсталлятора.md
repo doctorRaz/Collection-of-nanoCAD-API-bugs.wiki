@@ -143,3 +143,5 @@ update 31.07.2025\
  \
  Если нет файла `AppOptions.xml`, \
  взять этот файл и другие недостающие (например для СПДС) можно в `%ProgramData%\Nanosoft\nanoCAD x64 25.1\NanoSPDS\UserTemplates\ru-RU\`
+
+[Оригинал статьи](https://github.com/doctorRaz/Collection-of-nanoCAD-API-bugs/wiki/nanoCAD.-Установка-без-инсталлятора)
